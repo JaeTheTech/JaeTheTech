@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&duration=3000&pause=1000&color=A8A8A8&center=true&vCenter=true&repeat=true&width=550&height=24&lines=const+dev+%3D+new+JaeTheTech();+%2F%2F+13%2B+years+in+tech;dev.build('Personal+AI',+'Svart+Security');+%2F%2F+from+scratch;dev.stack+%3D+%5B'JS',+'Node',+'Rust',+'HTML%2FCSS'%5D;+%2F%2F+zero+frameworks;dev.philosophy+%3D+'Build+first%2C+read+later.';+%2F%2F+self-taught" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&duration=3000&pause=1000&color=A8A8A8&center=true&vCenter=true&repeat=true&width=550&height=24&lines=const+dev+%3D+new+JaeTheTech();+%2F%2F+14%2B+years+in+tech;dev.build('Personal+AI',+'Svart+Security');+%2F%2F+from+scratch;dev.stack+%3D+%5B'JS',+'Node',+'Rust',+'HTML%2FCSS'%5D;+%2F%2F+zero+frameworks;dev.philosophy+%3D+'Build+first%2C+read+later.';+%2F%2F+self-taught" alt="Typing SVG" />
 </div>
 
 <br>
@@ -17,9 +17,9 @@ const jae = {
   handle:     'JaeTheTech',
   role:       'Developer & Security Researcher',
   org:        'Svart Security',
-  inTechSince:  2013,  // 13+ years
-  buildingSince: 2016, // 10+ years — PCs from scratch
-  codingSince:   2020, // 6+ years
+  inTechSince:  2013,  // 14+ years
+  buildingSince: 2016, // 11+ years — PCs from scratch
+  codingSince:   2020, // 7+ years
   stack: [
     'JavaScript', 'Node.js', 'Rust',
     'HTML/CSS', 'Tauri', 'Cloudflare'
@@ -67,23 +67,23 @@ $ cat /dev/skills
 > Most of my work lives in **private repos** — public stats only show a fraction.
 
 <div align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=JaeTheTech&theme=github_dark&_ts=1798759390" alt="Profile Details" width="680">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=JaeTheTech&theme=github_dark&_ts=1798784712" alt="Profile Details" width="680">
 </div>
 
 <br>
 
 <div align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=JaeTheTech&theme=github_dark&_ts=1798759390" alt="Stats" height="160">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=JaeTheTech&theme=github_dark&_ts=1798784712" alt="Stats" height="160">
   &nbsp;&nbsp;
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=JaeTheTech&theme=github_dark&_ts=1798759390" alt="Languages" height="160">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=JaeTheTech&theme=github_dark&_ts=1798784712" alt="Languages" height="160">
 </div>
 
 <br>
 
 <div align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=JaeTheTech&theme=github_dark&utcOffset=0&_ts=1798759390" alt="Commits by Time" height="160">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=JaeTheTech&theme=github_dark&utcOffset=0&_ts=1798784712" alt="Commits by Time" height="160">
   &nbsp;&nbsp;
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=JaeTheTech&theme=github_dark&_ts=1798759390" alt="Most Commit Language" height="160">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=JaeTheTech&theme=github_dark&_ts=1798784712" alt="Most Commit Language" height="160">
 </div>
 
 ### `> timeline.log`
@@ -111,7 +111,7 @@ since   = 2013 tech / 2016 hardware / 2020 code
 
 [education]
 formal  = Entry Level 3 Functional Skills (English & Maths)
-real    = 13+ years self-taught by building
+real    = 14+ years self-taught by building
 note    = Autistic. Traditional education never clicked. Self-learning did.
 ```
 
@@ -132,4 +132,4 @@ note    = Autistic. Traditional education never clicked. Self-learning did.
 <code>// I build things, I break things, figure out how they work!</code>
 </div>
 
-<!-- updated: 2026-12-31 23:23 UTC -->
+<!-- updated: 2027-01-01 06:25 UTC -->
